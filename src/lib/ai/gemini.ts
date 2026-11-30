@@ -2,7 +2,7 @@
 // la chiave non passa dal server di LIFE 365 e non viene salvata nel database.
 
 /** Dal più veloce al più capace: se uno non risponde si passa al successivo. */
-export const MODELLI = ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-3.1-flash-lite", "gemini-3.5-flash"];
+export const MODELLI = ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-3.5-flash"];
 const API = "https://generativelanguage.googleapis.com/v1beta/models";
 const TIMEOUT_MS = 60_000;
 const CHIAVE_STORE = "life365-gemini-chiave";
